@@ -1,56 +1,101 @@
-Privacy Policy – DailyGo Drive
+# Privacy Policy – DailyGo Drive
 
-DailyGo Drive respects your privacy and processes certain data only to provide app functionality.
+**Last updated: November 22, 2026**
 
-Location Data
+This policy applies to the DailyGo Drive app for iPhone (App Store) and Android (Google Play). DailyGo Drive processes personal data only to provide the app's features. We do not sell your personal data.
 
-The app uses your device’s location to provide navigation features such as map display, speed camera alerts, nearby places, and optional live sharing with approved friends.
+## Who we are
 
-If enabled by the user, location data may be transmitted to our servers to support real-time features such as friend visibility and live updates.
+DailyGo Drive is developed by Costel Stanciu (Romania).
+Contact: stanciu.co@gmail.com
 
-Data Collection
+## Data we process
 
-DailyGo Drive may process the following data:
+**Location**
+- Precise location is used for the map, navigation, speed camera and road alerts, traffic, nearby places, truck parking, road reports and the nearby drivers chat.
+- While you drive or navigate, location is also used in the background. On iPhone this uses background location; on Android a visible notification is shown while it is active.
+- Your location is sent to our servers and map partners only when a feature needs it, for example to load road reports around you, to calculate a route, to show you on the map to nearby drivers if you use the community features, or to save a report you create.
 
-- Approximate or precise location (for navigation and alerts)
-- Account and profile information (display name, avatar)
-- Friend relationships and visibility settings
-- Optional shared data such as speed, activity, or media playback
-- Chat messages and interactions between users
+**Account and profile**
+- When you open the app for the first time, an anonymous account is created automatically. You do not need an email address or a password.
+- You can add a display name, a first and last name, and a profile photo.
+- We store app settings needed to run the service: vehicle type (car or truck), app language, country, app version, the time you last used the app, and your notification token.
 
-This data is used strictly to provide app functionality and is not sold to third parties.
+**Content you create**
+- Road reports (for example police or speed cameras) and your votes on reports.
+- Chat messages, photos and GIFs you send in the community chat.
+- Anonymous reviews of places, truck parking reports and facility information, parking coins.
 
-Third-Party Services
+**Premium and purchases**
+- Payments are handled only by Apple (App Store) or Google (Google Play). We never see or store your card details.
+- We store the status of your subscription (plan, price, currency, purchase and expiry dates, transaction or order ID) so Premium works and can be verified with Apple or Google.
+- **7-day welcome access and Premium codes:** to give the free 7-day welcome access and Premium codes only once per phone, the app stores a one-way encrypted value (SHA-256 hash) derived from the device identifier (on Android, the Android ID). This value cannot be turned back into the original identifier and is not used for advertising.
 
-DailyGo Drive uses third-party services such as:
+**Partner links**
+- If you install the app through a partner link, we record which partner referred you. On Android this uses the Google Play Install Referrer.
 
-- Firebase (for real-time database, messaging, and app functionality)
-- Apple services (for in-app purchases and subscriptions)
-- Google AdMob (for displaying ads, if applicable)
+**Microphone and camera**
+- The microphone is used only when you tap voice search. Speech recognition is done by Apple (iPhone) or Google (Android).
+- The camera is used only when you take a photo to share in the chat.
+- Voice guidance is generated on your phone.
 
-These services may process limited technical data according to their own privacy policies.
+**Usage, diagnostics and advertising**
+- We collect anonymous usage statistics and technical data (for example app version, device model, errors) to improve the app.
+- The free version shows ads. Ad partners may collect device data and an advertising identifier. On iPhone, personalised ads are used only if you allow tracking. In the European Economic Area, the UK and Switzerland, we ask for your consent before personalised ads are shown. You can change your choice at any time in Settings → Ad privacy.
 
-Advertising
+## Third-party services
 
-The app may display ads. Advertising partners may collect limited device data to provide relevant ads.
+| Service | Purpose | Data |
+|---|---|---|
+| Our own server (api.dailygo.cloud, hosted by IONOS in the EU) | Account, profile, reports, chat, parking, reviews, Premium status, codes | Data listed above |
+| HERE Technologies | Routes, traffic, search, incidents | Location, route start and destination |
+| OpenStreetMap / Overpass, OpenFreeMap | Map tiles, speed limits, truck restrictions, lanes | Location / map area, IP address |
+| Apple (MapKit, Look Around, App Store, Speech) – iPhone | Search, addresses, street imagery, purchases, voice search | Location, search text, voice, purchase data |
+| Google Play (Billing, Install Referrer, In-App Review, In-App Updates) – Android | Purchases, partner attribution, ratings, updates | Purchase data, referrer |
+| Google Firebase (Cloud Messaging; on iPhone also Analytics and In-App Messaging) | Notifications, usage statistics, in-app messages | Notification token, app instance ID, usage events |
+| TelemetryDeck – iPhone | Anonymous usage statistics | Anonymised usage signals |
+| Google AdMob and User Messaging Platform | Ads and ad consent | Advertising identifier, device data, IP address |
+| TikTok Business SDK | Measuring app installs and purchases from TikTok ads | Device data, advertising identifier (if allowed), app events |
+| GIPHY | GIF search in chat | Search text |
 
-Background Usage
+These providers process data under their own privacy policies.
 
-Location access may continue in the background to provide real-time alerts and navigation features while driving.
+## Why we process data (legal basis, GDPR)
 
-User Control
+- **To provide the app** you asked for (navigation, alerts, account, Premium): performance of a contract.
+- **Ads, ad measurement and personalised ads:** your consent, where required, and our legitimate interest in keeping a free version.
+- **Security, preventing abuse of free offers and codes, and improving the app:** our legitimate interest.
 
-Users can control privacy settings within the app, including location sharing, visibility, and social features.
+## How long we keep data
 
-Children’s Privacy
+- Account and profile data: until you delete your account.
+- Road reports and chat messages expire or are removed over time; when you delete your account they remain without your name.
+- Purchase records: as long as required for accounting and legal obligations.
+- The device hash used for the welcome offer and codes is kept so the offer cannot be claimed again.
 
-DailyGo Drive is not intended for children under 13.
+## Your rights and account deletion
 
-Changes
+You can access, correct or delete your data, object to processing, and withdraw consent at any time.
 
-This policy may be updated if app functionality changes.
+- **Delete your account in the app:** Settings → Account → Delete account.
+- **Or request deletion online:** https://app.dailygo.cloud/delete-account/
 
-Contact
+Deleting your account does not cancel a subscription. Cancel it in your App Store or Google Play account settings.
 
-For questions, contact:
+If you are in the EU, you may also complain to your data protection authority (in Romania: ANSPDCP).
+
+## Security
+
+Data is sent over encrypted connections (HTTPS) and access to our server is restricted.
+
+## Children
+
+DailyGo Drive is not intended for children under 13 and we do not knowingly collect their data.
+
+## Changes
+
+We may update this policy when the app changes. The date at the top shows the latest version.
+
+## Contact
+
 stanciu.co@gmail.com
