@@ -12,15 +12,15 @@ Contact: stanciu.co@gmail.com
 ## Data we process
 
 **Location**
-- Precise location is used for the map, navigation, speed camera and road alerts, traffic, nearby places, truck parking, road reports and the nearby drivers chat.
+- Precise location is used for the map, navigation, speed camera and road alerts, traffic, nearby places, truck parking, road reports, the local community chat and drivers on the map.
 - While you drive or navigate, location is also used in the background. On iPhone this uses background location; on Android a visible notification is shown while it is active.
-- Your location is sent to our servers and map partners only when a feature needs it, for example to load road reports around you, to calculate a route, to show you on the map to nearby drivers if you use the community features, or to save a report you create.
+- Your location is sent to our servers and map partners only when a feature needs it, for example to load road reports around you, to calculate a route, to show you on the map to nearby drivers if you turn this on, or to save a report you create.
 
 **Drivers on the map**
-- "See DailyGo drivers nearby" (on by default) shows other DailyGo drivers on your map as a car or truck icon. For this the app sends the map area you are looking at; your own position is not stored.
+- "See DailyGo drivers nearby" (on by default) shows other DailyGo drivers on your map as a car or truck icon. For this the app sends only an approximate map area (about 1 km); your own position is not stored and you are not shown to anyone.
 - "Show me to other drivers" is off until you turn it on (in the setup screen or in Settings). When it is on and you are driving with the app open, the app sends your position, direction, speed and vehicle type (car or truck) about every 10 seconds.
 - Other drivers see only the vehicle icon and its direction: no name, photo, profile or account ID. The ID they receive is random and changes every 15 minutes.
-- You are shown only while moving. After 5 minutes without moving you disappear; parked vehicles are never shown. Only drivers within about 1 km, or looking at the map at city level, can see you.
+- You are shown only while driving. If you stop moving or close the app, you disappear within 5 minutes, so parked vehicles do not stay visible. Only drivers within about 1 km, or looking at the map at city level, can see you.
 - We keep only your last position, in a temporary table that is cleared automatically after 5 minutes. No location history is stored. Turning the option off deletes your position immediately.
 
 **Account and profile**
@@ -54,7 +54,7 @@ Contact: stanciu.co@gmail.com
 
 | Service | Purpose | Data |
 |---|---|---|
-| Our own server (api.dailygo.cloud, hosted by IONOS in the EU) | Account, profile, reports, chat, parking, reviews, Premium status, codes | Data listed above |
+| Our own server (api.dailygo.cloud, hosted by IONOS in the EU) | Account, profile, reports, chat, parking, reviews, drivers on the map, Premium status, codes | Data listed above |
 | HERE Technologies | Routes, traffic, search, incidents | Location, route start and destination |
 | OpenStreetMap / Overpass, OpenFreeMap | Map tiles, speed limits, truck restrictions, lanes | Location / map area, IP address |
 | Apple (MapKit, Look Around, App Store, Speech) – iPhone | Search, addresses, street imagery, purchases, voice search | Location, search text, voice, purchase data |
