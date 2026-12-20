@@ -1,6 +1,6 @@
 # Privacy Policy – DailyGo Drive
 
-**Last updated: December 10, 2026**
+**Last updated: December 21, 2026**
 
 This policy applies to the DailyGo Drive app for iPhone (App Store) and Android (Google Play). DailyGo Drive processes personal data only to provide the app's features. We do not sell your personal data.
 
@@ -12,21 +12,28 @@ Contact: stanciu.co@gmail.com
 ## Data we process
 
 **Location**
-- Precise location is used for the map, navigation, speed camera and road alerts, traffic, nearby places, truck parking, road reports, the local community chat and drivers on the map.
+- Precise location is used for the map, navigation, speed camera and road alerts, traffic, nearby places, truck parking, road reports and the nearby drivers chat.
 - While you drive or navigate, location is also used in the background. On iPhone this uses background location; on Android a visible notification is shown while it is active.
-- Your location is sent to our servers and map partners only when a feature needs it, for example to load road reports around you, to calculate a route, to show you on the map to nearby drivers if you turn this on, or to save a report you create.
+- Your location is sent to our servers and map partners only when a feature needs it, for example to load road reports around you, to calculate a route, to show you on the map to nearby drivers if you use the community features, or to save a report you create.
 
 **Drivers on the map**
-- "See DailyGo drivers nearby" (on by default) shows other DailyGo drivers on your map as a car or truck icon. For this the app sends only an approximate map area (about 1 km); your own position is not stored and you are not shown to anyone.
+- "See DailyGo drivers nearby" (on by default) shows other DailyGo drivers on your map as a car or truck icon. For this the app sends the map area you are looking at; your own position is not stored.
 - "Show me to other drivers" is off until you turn it on (in the setup screen or in Settings). When it is on and you are driving with the app open, the app sends your position, direction, speed and vehicle type (car or truck) about every 10 seconds.
 - Other drivers see only the vehicle icon and its direction: no name, photo, profile or account ID. The ID they receive is random and changes every 15 minutes.
-- You are shown only while driving. If you stop moving or close the app, you disappear within 5 minutes, so parked vehicles do not stay visible. Only drivers within about 1 km, or looking at the map at city level, can see you.
+- You are shown only while moving. After 5 minutes without moving you disappear; parked vehicles are never shown. Only drivers within about 1 km, or looking at the map at city level, can see you.
 - We keep only your last position, in a temporary table that is cleared automatically after 5 minutes. No location history is stored. Turning the option off deletes your position immediately.
 
 **Account and profile**
-- When you open the app for the first time, an anonymous account is created automatically. You do not need an email address or a password.
+- When you open the app for the first time, an anonymous account is created automatically. You do not need a password.
 - You can add a display name, a first and last name, and a profile photo.
 - We store app settings needed to run the service: vehicle type (car or truck), app language, country, app version, the time you last used the app, and your notification token.
+
+**Email address (optional)**
+- You can add an email address when you set up the app or later in Settings → Profile. You can also skip it.
+- We send a 6-digit code to that address to confirm it is yours. The code expires after 10 minutes; we store only an encrypted form of it and delete it after one day.
+- We use your email only to connect your devices, so that Premium bought on one phone also works on your other phone or tablet (iPhone or Android, up to 3 devices), and to keep it after you change phones.
+- For each connected device we store its type and model name (for example "iPhone" or "Samsung SM-X200") and when it was last used. You see this list in Settings → Profile.
+- We do not send newsletters or advertising to your email and we do not share it with advertisers.
 
 **Content you create**
 - Road reports (for example police or speed cameras) and your votes on reports.
@@ -54,7 +61,8 @@ Contact: stanciu.co@gmail.com
 
 | Service | Purpose | Data |
 |---|---|---|
-| Our own server (api.dailygo.cloud, hosted by IONOS in the EU) | Account, profile, reports, chat, parking, reviews, drivers on the map, Premium status, codes | Data listed above |
+| Our own server (api.dailygo.cloud, hosted by IONOS in the EU) | Account, profile, reports, chat, parking, reviews, Premium status, codes | Data listed above |
+| IONOS email (app@dailygodrive.com) | Sending the 6-digit email code | Your email address |
 | HERE Technologies | Routes, traffic, search, incidents | Location, route start and destination |
 | OpenStreetMap / Overpass, OpenFreeMap | Map tiles, speed limits, truck restrictions, lanes | Location / map area, IP address |
 | Apple (MapKit, Look Around, App Store, Speech) – iPhone | Search, addresses, street imagery, purchases, voice search | Location, search text, voice, purchase data |
@@ -70,6 +78,7 @@ These providers process data under their own privacy policies.
 ## Why we process data (legal basis, GDPR)
 
 - **To provide the app** you asked for (navigation, alerts, account, Premium): performance of a contract.
+- **Your email address and connected devices:** performance of a contract (the feature you ask for when you add your email).
 - **Showing you to other drivers ("Show me to other drivers"):** your consent, which you can withdraw at any time in Settings.
 - **Ads, ad measurement and personalised ads:** your consent, where required, and our legitimate interest in keeping a free version.
 - **Security, preventing abuse of free offers and codes, and improving the app:** our legitimate interest.
@@ -77,6 +86,7 @@ These providers process data under their own privacy policies.
 ## How long we keep data
 
 - Account and profile data: until you delete your account.
+- Email address and the list of connected devices: until you delete your account. Email codes: deleted after one day.
 - Drivers on the map: only your last position, deleted automatically after 5 minutes (or immediately when you turn the option off).
 - Road reports and chat messages expire or are removed over time; when you delete your account they remain without your name.
 - Purchase records: as long as required for accounting and legal obligations.
@@ -86,7 +96,7 @@ These providers process data under their own privacy policies.
 
 You can access, correct or delete your data, object to processing, and withdraw consent at any time.
 
-- **Delete your account in the app:** Settings → Account → Delete account.
+- **Delete your account in the app:** Settings → Profile → Delete account. This also deletes your email address and your list of connected devices.
 - **Or request deletion online:** https://app.dailygo.cloud/delete-account/
 
 Deleting your account does not cancel a subscription. Cancel it in your App Store or Google Play account settings.
