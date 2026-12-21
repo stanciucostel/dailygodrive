@@ -33,7 +33,9 @@ Contact: stanciu.co@gmail.com
 - We send a 6-digit code to that address to confirm it is yours. The code expires after 10 minutes; we store only an encrypted form of it and delete it after one day.
 - We use your email only to connect your devices, so that Premium bought on one phone also works on your other phone or tablet (iPhone or Android, up to 3 devices), and to keep it after you change phones.
 - For each connected device we store its type and model name (for example "iPhone" or "Samsung SM-X200") and when it was last used. You see this list in Settings → Profile.
-- We do not send newsletters or advertising to your email and we do not share it with advertisers.
+- When a new device connects to your email, we send a security notice to that address with the device name and time, so you can remove it if it wasn't you.
+- **News and offers (optional):** only if you tick "Send me DailyGo news and offers by email" (unticked by default), we may email you about new features and offers. We store your choice and when you made it. You can stop them at any time in Settings → Profile → News by email, or with the unsubscribe link in every such email.
+- We never sell your email address or share it with advertisers.
 
 **Content you create**
 - Road reports (for example police or speed cameras) and your votes on reports.
@@ -62,7 +64,7 @@ Contact: stanciu.co@gmail.com
 | Service | Purpose | Data |
 |---|---|---|
 | Our own server (api.dailygo.cloud, hosted by IONOS in the EU) | Account, profile, reports, chat, parking, reviews, Premium status, codes | Data listed above |
-| IONOS email (app@dailygodrive.com) | Sending the 6-digit email code | Your email address |
+| IONOS email (app@dailygodrive.com) | Sending the 6-digit code, new-device security notices and, if you agreed, news emails | Your email address |
 | HERE Technologies | Routes, traffic, search, incidents | Location, route start and destination |
 | OpenStreetMap / Overpass, OpenFreeMap | Map tiles, speed limits, truck restrictions, lanes | Location / map area, IP address |
 | Apple (MapKit, Look Around, App Store, Speech) – iPhone | Search, addresses, street imagery, purchases, voice search | Location, search text, voice, purchase data |
@@ -79,6 +81,7 @@ These providers process data under their own privacy policies.
 
 - **To provide the app** you asked for (navigation, alerts, account, Premium): performance of a contract.
 - **Your email address and connected devices:** performance of a contract (the feature you ask for when you add your email).
+- **News and offers by email:** your consent, which you can withdraw at any time.
 - **Showing you to other drivers ("Show me to other drivers"):** your consent, which you can withdraw at any time in Settings.
 - **Ads, ad measurement and personalised ads:** your consent, where required, and our legitimate interest in keeping a free version.
 - **Security, preventing abuse of free offers and codes, and improving the app:** our legitimate interest.
@@ -87,6 +90,7 @@ These providers process data under their own privacy policies.
 
 - Account and profile data: until you delete your account.
 - Email address and the list of connected devices: until you delete your account. Email codes: deleted after one day.
+- Your choice about news emails and the record of when you gave or withdrew it: until you delete your account.
 - Drivers on the map: only your last position, deleted automatically after 5 minutes (or immediately when you turn the option off).
 - Road reports and chat messages expire or are removed over time; when you delete your account they remain without your name.
 - Purchase records: as long as required for accounting and legal obligations.
