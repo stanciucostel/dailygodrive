@@ -1,6 +1,6 @@
 # Privacy Policy – DailyGo Drive
 
-**Last updated: December 21, 2026**
+**Last updated: December 22, 2026**
 
 This policy applies to the DailyGo Drive app for iPhone (App Store) and Android (Google Play). DailyGo Drive processes personal data only to provide the app's features. We do not sell your personal data.
 
@@ -12,7 +12,7 @@ Contact: stanciu.co@gmail.com
 ## Data we process
 
 **Location**
-- Precise location is used for the map, navigation, speed camera and road alerts, traffic, nearby places, truck parking, road reports and the nearby drivers chat.
+- Precise location is used for the map, navigation, speed camera and road alerts, traffic, nearby places, truck parking, road reports, the nearby drivers chat and, when you publish a post, Moments.
 - While you drive or navigate, location is also used in the background. On iPhone this uses background location; on Android a visible notification is shown while it is active.
 - Your location is sent to our servers and map partners only when a feature needs it, for example to load road reports around you, to calculate a route, to show you on the map to nearby drivers if you use the community features, or to save a report you create.
 
@@ -47,8 +47,22 @@ Contact: stanciu.co@gmail.com
 
 **Content you create**
 - Road reports (for example police or speed cameras) and your votes on reports.
-- Chat messages, photos and GIFs you send in the community chat.
+- Chat messages, photos, voice messages and GIFs you send in the community chat.
+- Photos, videos, texts and comments you publish in Moments (see "Moments" below).
 - Anonymous reviews of places, truck parking reports and facility information, parking coins.
+
+**Moments (photo and video posts)**
+Moments is an optional part of the app, available where your app version includes it. It is meant for people aged 18 and over. It opens only after you accept its rules.
+- What we store when you publish: the photo or video, its sound, text, stickers, the music you chose, the drivers you tag, the place and the time.
+- **Who can see it:** posts are visible to everybody who uses Moments and can be shared by link outside the app. You can choose "Only me" for a post. Your display name, profile photo, cover, city, number of followers and comments are also visible, and other drivers can find you by name.
+- **Place:** by default other drivers see only the area (a point moved to the middle of a square of about 600 metres). The exact place is shown only if you turn it on. For other drivers, the place name and precise position disappear after 24 hours; the city stays.
+- Photos and videos are processed on your phone before they are uploaded, and hidden location data from the camera is removed.
+- We store your hearts, comments, follows, saved posts, tags, blocked users, notification choices, and which posts you watched and how many times, so that these features and the view counter work. Other people see only the number of views, not who watched.
+- **Notifications:** we notify you about comments, hearts, new followers, tags and new posts from drivers you follow. You can turn each of these off in the settings of Moments.
+- **Verified badge:** if you ask for it, we check your public name and photo by hand and store your request and our answer. We do not ask for identity documents.
+- **Reports:** if you report a post, comment or profile, we store the report and its reason so that we can check it. The reported person is not told who reported them. A post with several reports can be hidden automatically until we check it.
+- **How long:** you choose how long a post stays: from 24 hours to one year, or until you delete it. You can delete a post at any time.
+- **Delivery:** the original files are stored on our own server in the EU. To load faster, copies are delivered through the network of our provider bunny.net, which receives the IP address of the phone that loads them. Copies may be kept for a short time on servers near the viewer, also outside the EU. After a post is deleted we ask for its copies to be removed; a copy may remain there for up to about one day.
 
 **Premium and purchases**
 - Payments are handled only by Apple (App Store) or Google (Google Play). We never see or store your card details.
@@ -59,8 +73,9 @@ Contact: stanciu.co@gmail.com
 - If you install the app through a partner link, we record which partner referred you. On Android this uses the Google Play Install Referrer.
 
 **Microphone and camera**
-- The microphone is used only when you tap voice search. Speech recognition is done by Apple (iPhone) or Google (Android).
-- The camera is used only when you take a photo to share in the chat.
+- The microphone is used only when you tap voice search, record a voice message in the chat or film a video for Moments. Speech recognition is done by Apple (iPhone) or Google (Android).
+- The camera is used only when you open it to take a photo for the chat or your profile, or a photo or video for Moments.
+- From your photo library the app receives only the photos and videos you choose.
 - Voice guidance is generated on your phone.
 
 **Usage, diagnostics and advertising**
@@ -71,7 +86,8 @@ Contact: stanciu.co@gmail.com
 
 | Service | Purpose | Data |
 |---|---|---|
-| Our own server (api.dailygo.cloud, hosted by IONOS in the EU) | Account, profile, sync between your devices, reports, chat, parking, reviews, Premium status, codes | Data listed above |
+| Our own server (api.dailygo.cloud, hosted by IONOS in the EU) | Account, profile, sync between your devices, reports, chat, Moments, parking, reviews, Premium status, codes | Data listed above |
+| bunny.net (BunnyWay d.o.o., Slovenia) | Fast delivery of the photos and videos in Moments | The published files, IP address |
 | IONOS email (app@dailygodrive.com) | Sending the 6-digit code, new-device security notices and, if you agreed, news emails | Your email address |
 | HERE Technologies | Routes, traffic, search, incidents | Location, route start and destination |
 | OpenStreetMap / Overpass, OpenFreeMap | Map tiles, speed limits, truck restrictions, lanes | Location / map area, IP address |
@@ -81,7 +97,9 @@ Contact: stanciu.co@gmail.com
 | TelemetryDeck – iPhone | Anonymous usage statistics | Anonymised usage signals |
 | Google AdMob and User Messaging Platform | Ads and ad consent | Advertising identifier, device data, IP address |
 | TikTok Business SDK | Measuring app installs and purchases from TikTok ads | Device data, advertising identifier (if allowed), app events |
-| GIPHY | GIF search in chat | Search text |
+| MET Norway | Weather on the home screen | Approximate location (about 1 km), IP address |
+| GIPHY | GIF search in chat, stickers in Moments | Search text, IP address |
+| Wikipedia and Wikimedia Commons | Short texts and photos about places | Place name or area, IP address |
 
 These providers process data under their own privacy policies.
 
@@ -89,6 +107,7 @@ These providers process data under their own privacy policies.
 
 - **To provide the app** you asked for (navigation, alerts, account, Premium): performance of a contract.
 - **Your email address, connected devices and sync between them:** performance of a contract (the feature you ask for when you add your email).
+- **Moments:** performance of a contract (the feature you choose to use after accepting its rules). Checking reports and removing content that breaks the rules or the law: our legitimate interest and our legal obligations.
 - **News and offers by email:** your consent, which you can withdraw at any time.
 - **Showing you to other drivers ("Show me to other drivers"):** your consent, which you can withdraw at any time in Settings.
 - **Ads, ad measurement and personalised ads:** your consent, where required, and our legitimate interest in keeping a free version.
@@ -102,6 +121,7 @@ These providers process data under their own privacy policies.
 - Your choice about news emails and the record of when you gave or withdrew it: until you delete your account.
 - Drivers on the map: only your last position, deleted automatically after 5 minutes (or immediately when you turn the option off).
 - Road reports and chat messages expire or are removed over time; when you delete your account they remain without your name.
+- Moments: a post stays for the time you chose or until you delete it; its comments, hearts, views and saves are deleted with it. When you delete your account, your posts, comments, hearts, follows, cover and Moments profile are deleted too.
 - Purchase records: as long as required for accounting and legal obligations.
 - The device hash used for the welcome offer and codes is kept so the offer cannot be claimed again.
 
@@ -122,7 +142,7 @@ Data is sent over encrypted connections (HTTPS) and access to our server is rest
 
 ## Children
 
-DailyGo Drive is not intended for children under 13 and we do not knowingly collect their data.
+DailyGo Drive is not intended for children under 13 and we do not knowingly collect their data. Moments is meant only for people aged 18 and over. We do not tolerate any content that sexualises, exploits or endangers children: we remove it and report it to the authorities. You can report such content in the app or at stanciu.co@gmail.com.
 
 ## Changes
 
