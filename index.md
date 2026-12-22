@@ -7,7 +7,7 @@ This policy applies to the DailyGo Drive app for iPhone (App Store) and Android 
 ## Who we are
 
 DailyGo Drive is developed by Costel Stanciu (Romania).
-Contact: stanciu.co@gmail.com
+Contact: dailygodrive@gmail.com
 
 ## Data we process
 
@@ -142,7 +142,7 @@ Data is sent over encrypted connections (HTTPS) and access to our server is rest
 
 ## Children
 
-DailyGo Drive is not intended for children under 13 and we do not knowingly collect their data. Moments is meant only for people aged 18 and over. We do not tolerate any content that sexualises, exploits or endangers children: we remove it and report it to the authorities. You can report such content in the app or at stanciu.co@gmail.com.
+DailyGo Drive is not intended for children under 13 and we do not knowingly collect their data. Moments is meant only for people aged 18 and over. We do not tolerate any content that sexualises, exploits or endangers children: we remove it and report it to the authorities. You can report such content in the app or at dailygodrive@gmail.com.
 
 ## Changes
 
@@ -150,4 +150,4 @@ We may update this policy when the app changes. The date at the top shows the la
 
 ## Contact
 
-stanciu.co@gmail.com
+dailygodrive@gmail.com
