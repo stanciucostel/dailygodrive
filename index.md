@@ -1,6 +1,6 @@
 # Privacy Policy – DailyGo Drive
 
-**Last updated: December 22, 2026**
+**Last updated: December 23, 2026**
 
 This policy applies to the DailyGo Drive app for iPhone (App Store) and Android (Google Play). DailyGo Drive processes personal data only to provide the app's features. We do not sell your personal data.
 
@@ -54,7 +54,7 @@ Contact: dailygodrive@gmail.com
 **Moments (photo and video posts)**
 Moments is an optional part of the app, available where your app version includes it. It is meant for people aged 18 and over. It opens only after you accept its rules.
 - What we store when you publish: the photo or video, its sound, text, stickers, the music you chose, the drivers you tag, the place and the time.
-- **Who can see it:** posts are visible to everybody who uses Moments and can be shared by link outside the app. You can choose "Only me" for a post. Your display name, profile photo, cover, city, number of followers and comments are also visible, and other drivers can find you by name.
+- **Who can see it:** posts are visible to everybody who uses Moments and can be shared by link outside the app. You can choose "Only me" for a post. Your display name, profile photo, cover, city, number of followers and comments are also visible, and other drivers can find you by name. When you follow a driver, they see your name and photo.
 - **Place:** by default other drivers see only the area (a point moved to the middle of a square of about 600 metres). The exact place is shown only if you turn it on. For other drivers, the place name and precise position disappear after 24 hours; the city stays.
 - Photos and videos are processed on your phone before they are uploaded, and hidden location data from the camera is removed.
 - We store your hearts, comments, follows, saved posts, tags, blocked users, notification choices, and which posts you watched and how many times, so that these features and the view counter work. Other people see only the number of views, not who watched.
