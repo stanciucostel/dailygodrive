@@ -1,6 +1,6 @@
 # Privacy Policy – DailyGo Drive
 
-**Last updated: December 27, 2026**
+**Last updated: December 28, 2026**
 
 This policy applies to the DailyGo Drive app for iPhone (App Store) and Android (Google Play). DailyGo Drive processes personal data only to provide the app's features. We do not sell your personal data.
 
@@ -47,7 +47,7 @@ Contact: dailygodrive@gmail.com
 
 **Content you create**
 - Road reports (for example police or speed cameras) and your votes on reports.
-- Chat messages, photos, voice messages and GIFs you send in the community chat.
+- Messages, photos, videos, voice messages, GIFs and locations you send in the chat rooms, in private conversations and to DailyGo Support.
 - Photos, videos, texts and comments you publish in Moments (see "Moments" below).
 - Anonymous reviews of places, truck parking reports and facility information, parking coins.
 
@@ -55,8 +55,19 @@ Contact: dailygodrive@gmail.com
 - The first time you open the chat you choose how you appear: with your name and photo, or anonymous. Until you choose, you are anonymous and other people see only a short code.
 - If you choose name and photo, everybody in the chat sees your first name, the first letter of your last name (for example "Andrei M.") and your profile photo. An account with a verified badge is shown with its full public name. It is the same name and photo as in Moments; they are stored on our server even if you do not use Moments.
 - Only messages you write after this choice show your name. You can go back to anonymous at any time in the chat settings; your name and photo then disappear from your earlier messages too.
-- Each message also shows your country and an approximate area (about 1 km).
+- Each message also shows your country and an approximate area (about 1 km). Your exact position is sent only if you choose to send it in a message.
+- **How long:** messages, photos and voice messages in the rooms are deleted automatically after 30 days.
 - **Moderation:** texts are checked on our server for offensive words. If you report a message, we store the report, its reason and a copy of the message until we have checked it. A message reported by several people is hidden until we check it. We, and moderators we choose, can cancel a message that breaks the rules; other people then see only that it was cancelled and why.
+
+**Private conversations and DailyGo Support** (where your app version includes them)
+- **Who can use them:** private conversations are only for drivers aged 18 and over who show their name and photo in the chat. We ask you once to confirm your age and store when you confirmed it.
+- **Requests:** a private conversation starts with a request of one message. The other driver can accept, refuse or block. A request without an answer is deleted after 7 days.
+- **Who can see them:** only the two drivers. Photos, videos and voice messages are private files, without public links. The messages are stored on our server so that they can be delivered; they are not end-to-end encrypted, but we do not read them. We receive a copy of the last 30 messages only if one of the two drivers reports the conversation.
+- **Being found by name:** when you choose to show your name and photo, other drivers who show theirs can find you by your full name and send you a request. They see your first name, the first letter of your last name, your photo and the city you wrote in Moments, not your account. You can turn this off at any time in the chat settings; if you go back to anonymous, you can no longer be found.
+- **DailyGo Support:** here you write to our team, also as an anonymous driver. We see your messages and files, your name and photo or your short code, your country, phone type, app version, whether you have Premium and whether you have read our answer.
+- **Muting, blocking and deleting:** you can mute, block or delete each conversation. A private conversation deleted by one of the two drivers is deleted for both.
+- **How long:** messages are deleted automatically after 30 days. The record that a conversation exists is kept for up to about 180 days after it was last used, and a refused request for up to one year, so that the same driver cannot keep asking you. Reports are kept for up to 90 days, or until we have checked them.
+- **Notifications** on your phone can show the sender's name and the beginning of the message.
 
 **Moments (photo and video posts)**
 Moments is an optional part of the app, available where your app version includes it. It is meant for people aged 18 and over. It opens only after you accept its rules.
@@ -95,14 +106,14 @@ Moments is an optional part of the app, available where your app version include
 
 | Service | Purpose | Data |
 |---|---|---|
-| Our own server (api.dailygo.cloud, hosted by IONOS in the EU) | Account, profile, sync between your devices, reports, chat, Moments, parking, reviews, Premium status, codes | Data listed above |
+| Our own server (api.dailygo.cloud, hosted by IONOS in the EU) | Account, profile, sync between your devices, reports, chat, private conversations, Moments, parking, reviews, Premium status, codes | Data listed above |
 | bunny.net (BunnyWay d.o.o., Slovenia) | Fast delivery of the photos and videos in Moments and of public profile photos | The published files, IP address |
 | IONOS email (app@dailygodrive.com) | Sending the 6-digit code, new-device security notices and, if you agreed, news emails | Your email address |
 | HERE Technologies | Routes, traffic, search, incidents | Location, route start and destination |
 | OpenStreetMap / Overpass, OpenFreeMap | Map tiles, speed limits, truck restrictions, lanes | Location / map area, IP address |
 | Apple (MapKit, Look Around, App Store, Speech) – iPhone | Search, addresses, street imagery, purchases, voice search | Location, search text, voice, purchase data |
 | Google Play (Billing, Install Referrer, In-App Review, In-App Updates) – Android | Purchases, partner attribution, ratings, updates | Purchase data, referrer |
-| Google Firebase (Cloud Messaging; on iPhone also Analytics and In-App Messaging) | Notifications, usage statistics, in-app messages | Notification token, app instance ID, usage events |
+| Google Firebase (Cloud Messaging; on iPhone also Analytics and In-App Messaging) | Notifications, usage statistics, in-app messages | Notification token, text of the notification (for the chat: sender and beginning of the message), app instance ID, usage events |
 | TelemetryDeck – iPhone | Anonymous usage statistics | Anonymised usage signals |
 | Google AdMob and User Messaging Platform | Ads and ad consent | Advertising identifier, device data, IP address |
 | TikTok Business SDK | Measuring app installs and purchases from TikTok ads | Device data, advertising identifier (if allowed), app events |
@@ -118,6 +129,8 @@ These providers process data under their own privacy policies.
 - **Your email address, connected devices and sync between them:** performance of a contract (the feature you ask for when you add your email).
 - **Moments:** performance of a contract (the feature you choose to use after accepting its rules). Checking reports and removing content that breaks the rules or the law: our legitimate interest and our legal obligations.
 - **Showing your name and photo in the chat:** your consent, which you can withdraw at any time in the chat settings. Checking reports and cancelling messages that break the rules: our legitimate interest and our legal obligations.
+- **Private conversations and DailyGo Support:** performance of a contract (the feature you choose to use). Being found by your full name: your consent, which you can withdraw at any time in the chat settings.
+- **Blocking accounts that break the rules:** our legitimate interest in keeping other drivers safe.
 - **News and offers by email:** your consent, which you can withdraw at any time.
 - **Showing you to other drivers ("Show me to other drivers"):** your consent, which you can withdraw at any time in Settings.
 - **Ads, ad measurement and personalised ads:** your consent, where required, and our legitimate interest in keeping a free version.
@@ -130,7 +143,9 @@ These providers process data under their own privacy policies.
 - Synced data (Home, favourites, searches, routes, profile, truck, settings): until you delete it, turn sync off on all your devices, remove your last connected device, or delete the account of the device where Premium was paid. Only the last 100 searches and the last 20 started routes are kept.
 - Your choice about news emails and the record of when you gave or withdrew it: until you delete your account.
 - Drivers on the map: only your last position, deleted automatically after 5 minutes (or immediately when you turn the option off).
-- Road reports and chat messages expire or are removed over time; when you delete your account they remain without your name.
+- Road reports expire or are removed over time; when you delete your account they remain without your name.
+- Chat messages, in the rooms, in private conversations and in DailyGo Support: 30 days, or until you delete your account. When you delete your account, your messages, photos, videos and voice messages in the chat are deleted, and your private conversations are deleted for the other driver too. Files from private conversations and DailyGo Support are removed at the next daily clean-up.
+- If we block an account for breaking the rules, we keep the block, its reason and the device hash also after the account is deleted, so that the block cannot be avoided.
 - Moments: a post stays for the time you chose or until you delete it; its comments, hearts, views and saves are deleted with it. When you delete your account, your posts, comments, hearts, follows, cover and Moments profile are deleted too.
 - Purchase records: as long as required for accounting and legal obligations.
 - The device hash used for the welcome offer and codes is kept so the offer cannot be claimed again.
@@ -152,7 +167,7 @@ Data is sent over encrypted connections (HTTPS) and access to our server is rest
 
 ## Children
 
-DailyGo Drive is not intended for children under 13 and we do not knowingly collect their data. Moments is meant only for people aged 18 and over. We do not tolerate any content that sexualises, exploits or endangers children: we remove it and report it to the authorities. You can report such content in the app or at dailygodrive@gmail.com.
+DailyGo Drive is not intended for children under 13 and we do not knowingly collect their data. Moments and private conversations are meant only for people aged 18 and over. We do not tolerate any content that sexualises, exploits or endangers children: we remove it and report it to the authorities. You can report such content in the app or at dailygodrive@gmail.com.
 
 ## Changes
 
