@@ -1,6 +1,6 @@
 # Privacy Policy – DailyGo Drive
 
-**Last updated: December 28, 2026**
+**Last updated: December 29, 2026**
 
 This policy applies to the DailyGo Drive app for iPhone (App Store) and Android (Google Play). DailyGo Drive processes personal data only to provide the app's features. We do not sell your personal data.
 
@@ -115,6 +115,7 @@ Moments is an optional part of the app, available where your app version include
 | bunny.net (BunnyWay d.o.o., Slovenia) | Fast delivery of the photos and videos in Moments and of public profile photos | The published files, IP address |
 | IONOS email (app@dailygodrive.com) | Sending the 6-digit code, new-device security notices and, if you agreed, news emails | Your email address |
 | HERE Technologies | Routes, traffic, search, incidents | Location, route start and destination |
+| Google Maps Platform | Place information cards; on Android, the satellite map with traffic | Map area and the place opened, search text, device data, IP address |
 | OpenStreetMap / Overpass, OpenFreeMap | Map tiles, speed limits, truck restrictions, lanes | Location / map area, IP address |
 | Apple (MapKit, Look Around, App Store, Speech) – iPhone | Search, addresses, street imagery, purchases, voice search | Location, search text, voice, purchase data |
 | Google Play (Billing, Install Referrer, In-App Review, In-App Updates) – Android | Purchases, partner attribution, ratings, updates | Purchase data, referrer |
