@@ -1,6 +1,6 @@
 # Privacy Policy – DailyGo Drive
 
-**Last updated: December 29, 2026**
+**Last updated: December 30, 2026**
 
 This policy applies to the DailyGo Drive app for iPhone (App Store) and Android (Google Play). DailyGo Drive processes personal data only to provide the app's features. We do not sell your personal data.
 
@@ -102,6 +102,8 @@ Moments is an optional part of the app, available where your app version include
 - The camera is used only when you open it to take a photo for the chat or your profile, or a photo or video for Moments.
 - From your photo library the app receives only the photos and videos you choose.
 - Voice guidance is generated on your phone.
+- Music card (optional): if you allow it, the app reads what is playing on your phone (title, artist, cover) and, on iPhone, your playlists, only to show them on the map and to control the music. This stays on your phone and is not sent to us.
+- Phone notifications on the tablet (optional, Android, off until you turn it on): your phone sends its notifications (app, title, text) directly to your own tablet over Bluetooth. They do not pass through our server and are not saved.
 
 **Usage, diagnostics and advertising**
 - We collect anonymous usage statistics and technical data (for example app version, device model, errors) to improve the app.
@@ -117,7 +119,8 @@ Moments is an optional part of the app, available where your app version include
 | HERE Technologies | Routes, traffic, search, incidents | Location, route start and destination |
 | Google Maps Platform | Place information cards; on Android, the satellite map with traffic | Map area and the place opened, search text, device data, IP address |
 | OpenStreetMap / Overpass, OpenFreeMap | Map tiles, speed limits, truck restrictions, lanes | Location / map area, IP address |
-| Apple (MapKit, Look Around, App Store, Speech) – iPhone | Search, addresses, street imagery, purchases, voice search | Location, search text, voice, purchase data |
+| Apple (MapKit, Look Around, App Store, Speech) – iPhone | Satellite map, search, addresses, street imagery, purchases, voice search | Location / map area, search text, voice, purchase data, IP address |
+| National mapping agencies (Austria, Belgium – Flanders, Czechia, France, Germany – Bavaria and North Rhine-Westphalia, Luxembourg, Netherlands, Poland, Spain, Switzerland) – Android | Aerial photos, where the app shows them instead of the Google satellite map | Map area, IP address |
 | Google Play (Billing, Install Referrer, In-App Review, In-App Updates) – Android | Purchases, partner attribution, ratings, updates | Purchase data, referrer |
 | Google Firebase (Cloud Messaging; on iPhone also Analytics and In-App Messaging) | Notifications, usage statistics, in-app messages | Notification token, text of the notification (for the chat: sender and beginning of the message), app instance ID, usage events |
 | TelemetryDeck – iPhone | Anonymous usage statistics | Anonymised usage signals |
