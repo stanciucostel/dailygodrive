@@ -1,6 +1,6 @@
 # Privacy Policy – DailyGo Drive
 
-**Last updated: December 30, 2026**
+**Last updated: January 1, 2027**
 
 This policy applies to the DailyGo Drive app for iPhone (App Store) and Android (Google Play). DailyGo Drive processes personal data only to provide the app's features. We do not sell your personal data.
 
@@ -79,7 +79,7 @@ Moments is an optional part of the app, available where your app version include
 - Before you open Moments, the app asks for your date of birth. It is checked and kept only on your phone and is never sent to us.
 - Before publishing, photos and videos are checked automatically on your phone for nudity, and texts are checked on our server for offensive words. If something is refused, it is not published.
 - What we store when you publish: the photo or video, its sound, text, stickers, the music you chose, the drivers you tag, the place and the time.
-- **Who can see it:** posts are visible to everybody who uses Moments and can be shared by link outside the app. You can choose "Only me" for a post. Your display name, profile photo, cover, city, number of followers and comments are also visible, and other drivers can find you by name. When you follow a driver, they see your name and photo.
+- **Who can see it:** posts are visible to everybody who uses Moments and can be shared by link outside the app. You can choose "Only me" for a post. Your display name, profile photo, cover, city, number of followers and comments are also visible, and other drivers can find you by name. When you follow a driver, they see your name and photo. If you came to DailyGo through a partner, your Moments account follows that partner automatically, and the partner sees your name and photo. You can unfollow at any time.
 - **Place:** by default other drivers see only the area (a point moved to the middle of a square of about 600 metres). The exact place is shown only if you turn it on. For other drivers, the place name and precise position disappear after 24 hours; the city stays.
 - Photos and videos are processed on your phone before they are uploaded, and hidden location data from the camera is removed.
 - We store your hearts, comments, follows, saved posts, tags, blocked users, notification choices, and which posts you watched and how many times, so that these features and the view counter work. Other people see only the number of views, not who watched.
